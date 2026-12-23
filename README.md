@@ -6,8 +6,11 @@ A discrete-event, agent-based, and system dynamics simulation model of a steel m
 
 ## Preview
 
-* **2D Process Layout:** `![2D Simulation](docs/images/2d_layout.png)` *(add your screenshot)*
-* **Production & Utilization Charts:** `![Charts](docs/images/charts.png)` *(add your screenshot)*
+* **2D Process Layout:**
+  <img width="902" height="567" alt="Screenshot 2026-12-23 at 21 39 07" src="https://github.com/user-attachments/assets/13846de5-e42c-4317-b17c-a7e96bc726bc" />
+
+* **Simulation Run:**
+   <img width="758" height="370" alt="Screenshot 2026-12-23 at 21 40 49" src="https://github.com/user-attachments/assets/9fe0e011-afea-4681-a6b4-60f2aebc9697" />
 
 ## Project Overview
 
