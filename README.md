@@ -41,7 +41,7 @@ The simulation is structured around the `Main` agent and covers six core compone
 ## Repository Structure
 
 ```text
-├── model/
+├── Model/
 │   └── PMS_Steel_Mfg_Group09.alp  
 ├── docs/
 │   ├── PMS_Steel_Mfg_Report.pdf  
