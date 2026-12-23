@@ -41,10 +41,9 @@ The simulation is structured around the `Main` agent and covers six core compone
 
 ```text
 ├── model/
-│   └── PMS_Steel_Mfg_Group09.alp  # AnyLogic simulation model
+│   └── PMS_Steel_Mfg_Group09.alp  
 ├── docs/
-│   ├── PMS_Steel_Mfg_Report.pdf   # Sanitized project report (25 pages)
-│   └── images/                    # Screenshots of 2D layout, charts, and statecharts
+│   ├── PMS_Steel_Mfg_Report.pdf  
 └── README.md
 ```
 
@@ -64,7 +63,7 @@ The simulation is structured around the `Main` agent and covers six core compone
 ## How to Run
 
 1. Open **AnyLogic** (AnyLogic PLE 8.9).
-2. Select **File → Open** and choose `model/PMS_Steel_Mfg_Group09.alp`.
+2. Select **File → Open** and choose `model/PMS_Steel_Mfg_Youngu_Kang.alp`.
 3. Run the **Simulation** experiment to observe real-time 2D animation, statecharts, and KPI diagrams.
 4. Run the **Optimization** experiment to reproduce the maximum production configuration (`inputRate = 9`, `cranesNumber = 20`).
 
