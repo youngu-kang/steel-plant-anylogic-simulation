@@ -2,12 +2,12 @@
 
 A discrete-event, agent-based, and system dynamics simulation model of a steel manufacturing facility built in **AnyLogic**. This project models end-to-end steel production—from scrap input and melting to casting, cold rolling, coil storage, crane maintenance, and slab refurbishing—and optimizes key operational parameters to maximize total production.
 
-> **Note:** This repository contains a portfolio version of a university group project (`PMS_Steel_Mfg_Youngu_Kang`). Personal identifiers have been removed from shared documentation.
 
 ## Preview
 
 * **2D Process Layout:**
   <img width="902" height="567" alt="Screenshot 2026-12-23 at 21 39 07" src="https://github.com/user-attachments/assets/13846de5-e42c-4317-b17c-a7e96bc726bc" />
+
 
 
 * **Simulation Run:**
