@@ -60,7 +60,7 @@ The simulation is structured around the `Main` agent and covers six core compone
 
 ## How to Run
 
-1. Open **AnyLogic** ([add version, e.g., AnyLogic PLE 8.9]).
+1. Open **AnyLogic** (AnyLogic PLE 8.9).
 2. Select **File → Open** and choose `model/PMS_Steel_Mfg_Group09.alp`.
 3. Run the **Simulation** experiment to observe real-time 2D animation, statecharts, and KPI diagrams.
 4. Run the **Optimization** experiment to reproduce the maximum production configuration (`inputRate = 9`, `cranesNumber = 20`).
