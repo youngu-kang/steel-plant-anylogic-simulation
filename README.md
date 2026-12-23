@@ -43,3 +43,33 @@ The simulation is structured around the `Main` agent and covers six core compone
 │   ├── PMS_Steel_Mfg_Report.pdf   # Sanitized project report (25 pages)
 │   └── images/                    # Screenshots of 2D layout, charts, and statecharts
 └── README.md
+```
+
+## Key Parameters
+
+| Parameter | Description |
+| :--- | :--- |
+| `inputRate` | Material input rate into the production line |
+| `ladlesWeight` | Weight capacity per ladle |
+| `coilWeight` | Target weight per finished coil |
+| `coilsPerLadle` | Number of coils produced per ladle |
+| `cranesNumber` | Number of overhead cranes available |
+| `probPLTCM` | Routing probability to PLTCM |
+| `probCR` | Routing probability to cold rolling |
+| `MTTF` / `MTTM` / `MTTR` | Mean Time To Failure / Maintenance / Repair for cranes |
+
+## How to Run
+
+1. Open **AnyLogic** ([add version, e.g., AnyLogic PLE 8.9]).
+2. Select **File → Open** and choose `model/PMS_Steel_Mfg_Group09.alp`.
+3. Run the **Simulation** experiment to observe real-time 2D animation, statecharts, and KPI diagrams.
+4. Run the **Optimization** experiment to reproduce the maximum production configuration (`inputRate = 9`, `cranesNumber = 20`).
+
+## Tools & Concepts
+
+* **Simulation Software:** AnyLogic (Discrete-Event Simulation, Agent-Based Statecharts, System Dynamics)
+* **Topics:** Manufacturing Systems, Resource Utilization, Reliability & Maintenance Modeling, Parameter Optimization
+
+## Author
+
+* **Youngu Kang** — B.Sc. Industrial Engineering & Management (Minor in Data Science), Constructor University Bremen
