@@ -2,16 +2,15 @@
 
 A discrete-event, agent-based, and system dynamics simulation model of a steel manufacturing facility built in **AnyLogic**. This project models end-to-end steel production—from scrap input and melting to casting, cold rolling, coil storage, crane maintenance, and slab refurbishing—and optimizes key operational parameters to maximize total production.
 
-
 ## Preview
 
-* **2D Process Layout:**
+- **2D Process Layout:**
+
   <img width="902" height="567" alt="Screenshot 2026-12-23 at 21 39 07" src="https://github.com/user-attachments/assets/13846de5-e42c-4317-b17c-a7e96bc726bc" />
 
+- **Simulation Run:**
 
-
-* **Simulation Run:**
-   <img width="758" height="370" alt="Screenshot 2026-12-23 at 21 40 49" src="https://github.com/user-attachments/assets/9fe0e011-afea-4681-a6b4-60f2aebc9697" />
+  <img width="758" height="370" alt="Screenshot 2026-12-23 at 21 40 49" src="https://github.com/user-attachments/assets/9fe0e011-afea-4681-a6b4-60f2aebc9697" />
 
 ## Project Overview
 
@@ -42,9 +41,9 @@ The simulation is structured around the `Main` agent and covers six core compone
 
 ```text
 ├── Model/
-│   └── PMS_Steel_Mfg_Group09.alp  
+│   └── PMS_Steel_Mfg_Youngu_Kang.alp
 ├── docs/
-│   ├── PMS_Steel_Mfg_Report.pdf  
+│   └── PMS_Steel_Mfg_Youngu_Kang.pdf
 └── README.md
 ```
 
@@ -64,15 +63,15 @@ The simulation is structured around the `Main` agent and covers six core compone
 ## How to Run
 
 1. Open **AnyLogic** (AnyLogic PLE 8.9).
-2. Select **File → Open** and choose `model/PMS_Steel_Mfg_Youngu_Kang.alp`.
+2. Select **File → Open** and choose `Model/PMS_Steel_Mfg_Youngu_Kang.alp`.
 3. Run the **Simulation** experiment to observe real-time 2D animation, statecharts, and KPI diagrams.
 4. Run the **Optimization** experiment to reproduce the maximum production configuration (`inputRate = 9`, `cranesNumber = 20`).
 
 ## Tools & Concepts
 
-* **Simulation Software:** AnyLogic (Discrete-Event Simulation, Agent-Based Statecharts, System Dynamics)
-* **Topics:** Manufacturing Systems, Resource Utilization, Reliability & Maintenance Modeling, Parameter Optimization
+- **Simulation Software:** AnyLogic (Discrete-Event Simulation, Agent-Based Statecharts, System Dynamics)
+- **Topics:** Manufacturing Systems, Resource Utilization, Reliability & Maintenance Modeling, Parameter Optimization
 
 ## Author
 
-* **Youngu Kang** — B.Sc. Industrial Engineering & Management (Minor in Data Science), Constructor University Bremen
+- **Youngu Kang** — B.Sc. Industrial Engineering & Management (Minor in Data Science), Constructor University Bremen
