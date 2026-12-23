@@ -1,25 +1,45 @@
-# steel-plant-anylogic-simulation
+# Steel Manufacturing Process Simulation (AnyLogic)
 
-Hybrid simulation model built in **AnyLogic** to analyze production flows, crane reliability, and equipment bottlenecks in a steel manufacturing plant.
+A discrete-event, agent-based, and system dynamics simulation model of a steel manufacturing facility built in **AnyLogic**. This project models end-to-end steel production—from scrap input and melting to casting, cold rolling, coil storage, crane maintenance, and slab refurbishing—and optimizes key operational parameters to maximize total production.
 
-Developed for the *Process Modeling & Simulation* coursework at Constructor University Bremen (Fall 2026).
+> **Note:** This repository contains a portfolio version of a university group project (`PMS_Steel_Mfg_Group09`). Personal identifiers have been removed from shared documentation.
 
-## What was implemented
-- **Extended plant production logic:** Added operational flow logic on top of a baseline steel manufacturing plant model to track bottlenecks and throughput.
-- **Agent-based modeling:** Built statecharts to represent operational states and transitions for ladles and steel coils.
-- **System Dynamics submodel:** Modeled both manual and automated slab refurbishing processes.
-- **Equipment reliability:** Implemented overhead crane breakdown and preventive maintenance mechanisms using downtime blocks and exponential failure distributions.
-- **Visualization:** Added real-time charts/dashboards to monitor throughput, equipment utilization, and operational constraints.
+## Preview
 
-## Tools & Methods
-- **Software:** AnyLogic (PLE)
-- **Paradigms:** Agent-Based Modeling (ABM), Discrete-Event Simulation (DES), System Dynamics (SD)
-- **Focus Areas:** Bottleneck analysis, downtime/maintenance modeling, utilization tracking
+* **2D Process Layout:** `![2D Simulation](docs/images/2d_layout.png)` *(add your screenshot)*
+* **Production & Utilization Charts:** `![Charts](docs/images/charts.png)` *(add your screenshot)*
 
-## Files
-*(Update this list based on what you upload)*
-- `screenshots/` - Model layout, statecharts, SD submodel, and simulation result charts
-- `*.alp` - AnyLogic model file (optional)
+## Project Overview
 
-## How to view
-Since `.alp` files cannot be previewed directly on GitHub, check the `screenshots/` folder for the plant layout, agent statecharts, System Dynamics diagram, and utilization graphs. To run the simulation, open the `.alp` file in AnyLogic.
+The simulation is structured around the `Main` agent and covers six core components:
+
+1. **2D Simulation Model**
+   - Models the steel production line using key blocks including `ScrapInput1/2`, `EAF_1/2` (Electric Arc Furnaces), `LadleFurnace_1/2`, `RH_Plant`, `CSP_Furnace`, `casting`, `batch`, `PLTCM`, `SL`, `BAF`, `SPM`, `CAL`, and `storageCoils`.
+   - Configurable parameters: `inputRate`, `ladlesWeight`, `coilWeight`, `coilsPerLadle`, `cranesNumber`, `probPLTCM`, and `probCR`.
+
+2. **Performance Metrics & Diagrams**
+   - Tracks and visualizes total production (via the `totalProduction` function), slab processing time, slab/coil production counts, product-type breakdown bar charts, and crane utilization.
+
+3. **Agent Statecharts & Visual Feedback**
+   - Implements stage-based color changes using statecharts for both `Ladle` and `Coil` agents to monitor material flow and processing status in real time.
+
+4. **Optimization Experiment**
+   - Maximizes total production by tuning input rate and resource capacity.
+   - **Optimal Result:** `totalProduction = 1,036` achieved at `inputRate = 9` and `cranesNumber = 20`.
+
+5. **Crane Breakdowns & Maintenance**
+   - Incorporates reliability modeling using `MTTF`, `MTTM`, and `MTTR` parameters.
+   - Uses a `Downtime` block, `maintenanceEvent`, and a dedicated crane statechart to capture unplanned failures and scheduled maintenance.
+
+6. **Slab Refurbishing Sub-Model (System Dynamics)**
+   - Integrates a System Dynamics sub-model to represent the slab refurbishing loop alongside the discrete-event production line.
+
+## Repository Structure
+
+```text
+├── model/
+│   └── PMS_Steel_Mfg_Group09.alp  # AnyLogic simulation model
+├── docs/
+│   ├── PMS_Steel_Mfg_Report.pdf   # Sanitized project report (25 pages)
+│   └── images/                    # Screenshots of 2D layout, charts, and statecharts
+└── README.md
